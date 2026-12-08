@@ -3,7 +3,27 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</script>
+  <!-- Event snippet for Click to call conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18401233087/Z4-FCLfOzccdEL-RssZE',
+      'value': 1.0,
+      'currency': 'USD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Best Bed Bug Fumigation Nairobi | Bed Bug Extermination & Control Near Me | 4-Month Guarantee | Neptune Pest Control</title><meta name="description" content="Bed bug fumigation in Nairobi with a 4-month guarantee and free re-treatments. We treat all life stages. Call or WhatsApp for a free quote."><link rel="icon" href="assets/img/favicon.png"><link rel="stylesheet" href="assets/css/style.css"></head>
 <body id="top" data-service="bedbug" data-name="bed bug fumigation in Nairobi">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
